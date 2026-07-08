@@ -1,0 +1,58 @@
+[
+  {
+    "id": "5307b322-f36f-424c-a6cc-7e8bc69ce7b0",
+    "title": "Replace HVAC filter — Building A",
+    "description": "Quarterly filter replacement for the rooftop HVAC unit serving Building A, floors 1-3.",
+    "priority": "Medium",
+    "status": "Open",
+    "updatedAt": "2026-07-08T08:19:51.689Z"
+  },
+  {
+    "id": "d4e44f1f-053c-46de-b1ad-1b076fd8e7b3",
+    "title": "Fix leaking valve in server room",
+    "description": "Coolant valve on the CRAC unit is leaking slowly. Needs inspection before it affects uptime.",
+    "priority": "High",
+    "status": "In Progress",
+    "updatedAt": "2026-07-07T08:19:51.690Z"
+  },
+  {
+    "id": "f55d08cd-5dde-4ec3-9340-4fb181929da9",
+    "title": "Repaint loading dock markings",
+    "description": "Faded floor markings at the loading dock need repainting for safety compliance.",
+    "priority": "Low",
+    "status": "Open",
+    "updatedAt": "2026-07-05T08:19:51.691Z"
+  },
+  {
+    "id": "e83206a3-1a10-4695-8d95-460ff71db02c",
+    "title": "Replace broken conveyor belt sensor",
+    "description": "Sensor #14 on the main conveyor line intermittently fails, causing false stops.",
+    "priority": "High",
+    "status": "Open",
+    "updatedAt": "2026-07-06T08:19:51.691Z"
+  },
+  {
+    "id": "178e6eb2-e656-4519-9118-42f3cdc46fe6",
+    "title": "Annual fire extinguisher inspection",
+    "description": "Routine annual inspection and tagging of all fire extinguishers on site.",
+    "priority": "Medium",
+    "status": "Done",
+    "updatedAt": "2026-07-08T08:22:03.090Z"
+  },
+  {
+    "id": "e98209d1-baea-4b75-a88f-fc1fbe199444",
+    "title": "Calibrate warehouse forklift scales",
+    "description": "Forklift #3 and #5 weight scales are reading ~2% high and need recalibration.",
+    "priority": "Low",
+    "status": "In Progress",
+    "updatedAt": "2026-07-03T08:19:51.691Z"
+  },
+  {
+    "id": "cdd88492-a047-48e1-a3a5-d343e5b0f2cc",
+    "title": "Replace flickering hallway lighting",
+    "description": "Fluorescent tubes in the east hallway are flickering and need replacement.",
+    "priority": "Low",
+    "status": "Done",
+    "updatedAt": "2026-06-24T08:19:51.691Z"
+  }
+]
