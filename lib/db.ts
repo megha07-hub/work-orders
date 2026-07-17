@@ -1,8 +1,12 @@
 import { promises as fs } from "fs";
+import os from "os";
 import path from "path";
 import { WorkOrder } from "./types";
 
-const DATA_DIR = path.join(process.cwd(), "data");
+const SEED_FILE = path.join(process.cwd(), "data", "work-orders.json");
+const DATA_DIR = process.env.VERCEL
+  ? path.join(os.tmpdir(), "work-orders-data")
+  : path.join(process.cwd(), "data");
 const DATA_FILE = path.join(DATA_DIR, "work-orders.json");
 
 /**
@@ -19,7 +23,11 @@ async function ensureDataFile(): Promise<void> {
   try {
     await fs.access(DATA_FILE);
   } catch {
-    await fs.writeFile(DATA_FILE, "[]\n", "utf-8");
+    let seed = "[]\n";
+    try {
+      seed = await fs.readFile(SEED_FILE, "utf-8");
+    } catch { }
+    await fs.writeFile(DATA_FILE, seed, "utf-8");
   }
 }
 
